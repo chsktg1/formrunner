@@ -1,0 +1,51 @@
+{
+  "name": "Priority intake",
+  "steps": [
+    { "name": "Open intake", "action": "goto", "path": "/intake" },
+    {
+      "name": "Set requester",
+      "action": "fill",
+      "selector": "#person",
+      "value": "Casey Example"
+    },
+    {
+      "name": "Choose priority",
+      "action": "select",
+      "selector": "#plan",
+      "value": "Priority"
+    },
+    { "name": "Review details", "action": "click", "selector": "#review" },
+    { "name": "Verify review", "action": "assertUrl", "path": "/review" },
+    {
+      "name": "Read request",
+      "action": "extractTable",
+      "selector": "#summary"
+    },
+    {
+      "name": "Capture review",
+      "action": "screenshot",
+      "selector": "#summary"
+    },
+    {
+      "name": "Submit request",
+      "action": "click",
+      "selector": "#submit",
+      "submitOnce": true,
+      "approvalRequired": true,
+      "timeoutMs": 5000
+    },
+    {
+      "name": "Check destination",
+      "action": "assertUrl",
+      "path": "/confirmation"
+    },
+    {
+      "name": "Verify reference",
+      "action": "assertText",
+      "selector": "#reference",
+      "text": "FR-",
+      "timeoutMs": 2000,
+      "retry": { "retryable": true, "maxAttempts": 2 }
+    }
+  ]
+}

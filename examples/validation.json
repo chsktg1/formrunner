@@ -1,0 +1,14 @@
+{
+  "name": "Missing requester",
+  "steps": [
+    { "name": "Open intake", "action": "goto", "path": "/intake" },
+    { "name": "Review details", "action": "click", "selector": "#review" },
+    {
+      "name": "Check required field error",
+      "action": "assertText",
+      "selector": "#error",
+      "text": "Enter a requester name"
+    },
+    { "name": "Capture validation", "action": "screenshot" }
+  ]
+}

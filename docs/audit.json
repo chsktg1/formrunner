@@ -1,0 +1,235 @@
+{
+  "id": "aff7b012-e751-4038-9bb9-3d31d3361d1e",
+  "workflowId": "happy",
+  "key": "console-test",
+  "status": "completed",
+  "cursor": 10,
+  "createdAt": "2026-12-25T21:07:32.161Z",
+  "events": [
+    {
+      "index": 0,
+      "action": "goto",
+      "at": "2026-12-25T21:07:32.211Z",
+      "outcome": "started",
+      "attempt": 1,
+      "durationMs": 0
+    },
+    {
+      "index": 0,
+      "action": "goto",
+      "at": "2026-12-25T21:07:32.211Z",
+      "outcome": "passed",
+      "attempt": 1,
+      "durationMs": 34,
+      "url": "http://127.0.0.1:33835/demo/aff7b012-e751-4038-9bb9-3d31d3361d1e/intake",
+      "screenshot": "0-1.png"
+    },
+    {
+      "index": 1,
+      "action": "fill",
+      "selector": "#person",
+      "at": "2026-12-25T21:07:32.303Z",
+      "outcome": "started",
+      "attempt": 1,
+      "durationMs": 0
+    },
+    {
+      "index": 1,
+      "action": "fill",
+      "selector": "#person",
+      "at": "2026-12-25T21:07:32.303Z",
+      "outcome": "passed",
+      "attempt": 1,
+      "durationMs": 8,
+      "url": "http://127.0.0.1:33835/demo/aff7b012-e751-4038-9bb9-3d31d3361d1e/intake",
+      "screenshot": "1-1.png"
+    },
+    {
+      "index": 2,
+      "action": "select",
+      "selector": "#plan",
+      "at": "2026-12-25T21:07:32.337Z",
+      "outcome": "started",
+      "attempt": 1,
+      "durationMs": 0
+    },
+    {
+      "index": 2,
+      "action": "select",
+      "selector": "#plan",
+      "at": "2026-12-25T21:07:32.337Z",
+      "outcome": "passed",
+      "attempt": 1,
+      "durationMs": 5,
+      "url": "http://127.0.0.1:33835/demo/aff7b012-e751-4038-9bb9-3d31d3361d1e/intake",
+      "screenshot": "2-1.png"
+    },
+    {
+      "index": 3,
+      "action": "click",
+      "selector": "#review",
+      "at": "2026-12-25T21:07:32.368Z",
+      "outcome": "started",
+      "attempt": 1,
+      "durationMs": 0
+    },
+    {
+      "index": 3,
+      "action": "click",
+      "selector": "#review",
+      "at": "2026-12-25T21:07:32.368Z",
+      "outcome": "passed",
+      "attempt": 1,
+      "durationMs": 64,
+      "url": "http://127.0.0.1:33835/demo/aff7b012-e751-4038-9bb9-3d31d3361d1e/review",
+      "screenshot": "3-1.png"
+    },
+    {
+      "index": 4,
+      "action": "assertUrl",
+      "at": "2026-12-25T21:07:32.502Z",
+      "outcome": "started",
+      "attempt": 1,
+      "durationMs": 0
+    },
+    {
+      "index": 4,
+      "action": "assertUrl",
+      "at": "2026-12-25T21:07:32.502Z",
+      "outcome": "passed",
+      "attempt": 1,
+      "durationMs": 1,
+      "url": "http://127.0.0.1:33835/demo/aff7b012-e751-4038-9bb9-3d31d3361d1e/review",
+      "screenshot": "4-1.png"
+    },
+    {
+      "index": 5,
+      "action": "extractTable",
+      "selector": "#summary",
+      "at": "2026-12-25T21:07:32.534Z",
+      "outcome": "started",
+      "attempt": 1,
+      "durationMs": 0
+    },
+    {
+      "index": 5,
+      "action": "extractTable",
+      "selector": "#summary",
+      "at": "2026-12-25T21:07:32.534Z",
+      "outcome": "passed",
+      "attempt": 1,
+      "durationMs": 22,
+      "rows": [
+        [
+          "Requester",
+          "Casey Example"
+        ],
+        [
+          "Service",
+          "Priority"
+        ]
+      ],
+      "url": "http://127.0.0.1:33835/demo/aff7b012-e751-4038-9bb9-3d31d3361d1e/review",
+      "screenshot": "5-1.png"
+    },
+    {
+      "index": 6,
+      "action": "screenshot",
+      "selector": "#summary",
+      "at": "2026-12-25T21:07:32.584Z",
+      "outcome": "started",
+      "attempt": 1,
+      "durationMs": 0
+    },
+    {
+      "index": 6,
+      "action": "screenshot",
+      "selector": "#summary",
+      "at": "2026-12-25T21:07:32.584Z",
+      "outcome": "passed",
+      "attempt": 1,
+      "durationMs": 54,
+      "url": "http://127.0.0.1:33835/demo/aff7b012-e751-4038-9bb9-3d31d3361d1e/review",
+      "screenshot": "6-1.png"
+    },
+    {
+      "index": 7,
+      "action": "click",
+      "selector": "#submit",
+      "at": "2026-12-25T21:07:32.698Z",
+      "outcome": "waiting",
+      "attempt": 0,
+      "durationMs": 0,
+      "url": "http://127.0.0.1:33835/demo/aff7b012-e751-4038-9bb9-3d31d3361d1e/review",
+      "screenshot": "7-gate.png"
+    },
+    {
+      "index": 7,
+      "action": "click",
+      "selector": "#submit",
+      "at": "2026-12-25T21:07:33.590Z",
+      "outcome": "approved",
+      "attempt": 0,
+      "durationMs": 0
+    },
+    {
+      "index": 7,
+      "action": "click",
+      "selector": "#submit",
+      "at": "2026-12-25T21:07:33.675Z",
+      "outcome": "claimed",
+      "attempt": 1,
+      "durationMs": 0
+    },
+    {
+      "index": 7,
+      "action": "click",
+      "selector": "#submit",
+      "at": "2026-12-25T21:07:33.675Z",
+      "outcome": "passed",
+      "attempt": 1,
+      "durationMs": 77,
+      "url": "http://127.0.0.1:33835/demo/aff7b012-e751-4038-9bb9-3d31d3361d1e/confirmation",
+      "screenshot": "7-1.png"
+    },
+    {
+      "index": 8,
+      "action": "assertUrl",
+      "at": "2026-12-25T21:07:33.824Z",
+      "outcome": "started",
+      "attempt": 1,
+      "durationMs": 0
+    },
+    {
+      "index": 8,
+      "action": "assertUrl",
+      "at": "2026-12-25T21:07:33.824Z",
+      "outcome": "passed",
+      "attempt": 1,
+      "durationMs": 1,
+      "url": "http://127.0.0.1:33835/demo/aff7b012-e751-4038-9bb9-3d31d3361d1e/confirmation",
+      "screenshot": "8-1.png"
+    },
+    {
+      "index": 9,
+      "action": "assertText",
+      "selector": "#reference",
+      "at": "2026-12-25T21:07:33.852Z",
+      "outcome": "started",
+      "attempt": 1,
+      "durationMs": 0
+    },
+    {
+      "index": 9,
+      "action": "assertText",
+      "selector": "#reference",
+      "at": "2026-12-25T21:07:33.852Z",
+      "outcome": "passed",
+      "attempt": 1,
+      "durationMs": 4,
+      "url": "http://127.0.0.1:33835/demo/aff7b012-e751-4038-9bb9-3d31d3361d1e/confirmation",
+      "screenshot": "9-1.png"
+    }
+  ],
+  "reference": "FR-CBA337FF"
+}

@@ -1,0 +1,53 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Formrunner | Operations</title>
+    <link rel="stylesheet" href="/style.css" />
+    <script src="/app.js" defer></script>
+  </head>
+  <body>
+    <header>
+      <b><span>▥</span> formrunner</b
+      ><a href="/demo" target="_blank" rel="noopener">Open local intake ↗</a>
+    </header>
+    <main>
+      <small>OPERATIONS / LOCAL SANDBOX</small>
+      <h1>Workflow runs</h1>
+      <form id="launch">
+        <label>Workflow<select id="flow"></select></label
+        ><label
+          >Run key<input
+            id="key"
+            required
+            pattern="[A-Za-z0-9_.\-]{1,100}" /></label
+        ><button>Start run →</button
+        ><button type="button" class="alt" id="create">New workflow</button>
+      </form>
+      <p id="notice" role="alert"></p>
+      <div class="grid">
+        <aside>
+          <h2>Run history</h2>
+          <div id="history"></div>
+        </aside>
+        <section id="detail"></section>
+      </div>
+    </main>
+    <dialog>
+      <form id="editor">
+        <h2>Create workflow</h2>
+        <label
+          >JSON definition<textarea
+            id="json"
+            rows="17"
+            spellcheck="false"
+          ></textarea>
+        </label>
+        <p role="alert" id="problem"></p>
+        <button>Save workflow</button>
+        <button type="button" class="alt" id="cancel">Cancel</button>
+      </form>
+    </dialog>
+  </body>
+</html>
